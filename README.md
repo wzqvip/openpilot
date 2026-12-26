@@ -20,12 +20,13 @@
 | 纵向 | 最大加速度百分比（50–100） | `AccelLimitPercent` | 100 |
 | 纵向 | 弯道减速力度百分比 | `CurveSlowdownPercent` | 100 |
 | 纵向 | 红灯/停车标志提前刹车：模型一规划停车就开始刹，后段逐渐变轻（仅实验模式，只会增加刹车） | `EarlyStopBrake` | 关 |
+| 纵向 | 刹车力度不足补偿：车实际减速不够时多请求最多 0.6 m/s²（只会增加刹车） | `BrakeShortfallComp` | 关 |
 | 语音 | 中文语音提示：开启/退出、变道、注意盲区、前方停车、弯道减速、限速变化等 | `VoicePrompts` | 关 |
 | 语音 | 弯道语音只在弯道速度比当前和设定速度都低一定值时播报 | `CurveVoiceMargin` | 5 |
 | 语音 | 巡航退出后前方有碰撞风险时语音提醒（只提醒，不控制） | `DisengagedCollisionVoice` | 开 |
 | 语音 | 语音音量、随车速提高音量 | `VoiceGainPercent`、`SpeedAdaptiveVolume` | 100、关 |
 | 界面 | 右上角速度面板：当前车速（达到设定速度变绿）、挡位 P/R/N/D1–D6、弯道目标速度 `CURVE`；有前车时显示前车速度和车距 | `HudShowSpeeds` | 关 |
-| 界面 | 车距固定用米显示（车速仍用 mph） | `HudGapMeters` | 关 |
+| 界面 | 车距显示单位：自动（跟随速度单位）/ 米 / 英尺 / 秒（时距） | `HudGapUnit` | 自动 |
 | 界面 | 识别不到人脸时，驾驶员监控图标显示红色禁止符号 | `DmNoFaceIcon` | 关 |
 | 录像 | 座舱视频改为 1 Mbps 低码率（约 7.5 MB/分钟，原来约 38 MB） | `RecordFrontLowBitrate` | 关 |
 | 上传 | 座舱视频不上传给 comma（行车视频照常；sunnylink 和 SSH 拉取不受影响） | `BlockDriverCamUploadComma` | 关 |
